@@ -4,15 +4,15 @@ ventana = tk.Tk()
 ventana.title("Calculadora")
 ventana.geometry("800x600")
 
-etiqueta = tk.Label(ventana, text="CALCULADORA DE 2 ENTEROS: ")
+etiqueta = tk.Label(ventana, text="CALCULADORA DE 2 ENTEROS: ", font = ("Comic Sans MS", 20, "bold"))
 etiqueta.pack(pady = 5)
 
-etiqueta2 = tk.Label(ventana, text="Número 1: ")
+etiqueta2 = tk.Label(ventana, text="Número 1: ", font = ("Arial",20, "bold"))
 etiqueta2.pack(pady = 5)
 entrada1 = tk.Entry(ventana)
 entrada1.pack(pady = 5)
 
-etiqueta3 = tk.Label(ventana, text="Número 2: ")
+etiqueta3 = tk.Label(ventana, text="Número 2: ", font = ("Arial",20, "bold"))
 etiqueta3.pack(pady = 5)
 entrada2 = tk.Entry(ventana)
 entrada2.pack(pady = 5)
@@ -48,6 +48,7 @@ def limpiar():
     entrada2.delete(0, tk.END)
     etiqueta.config(text = "CALCULADORA DE 2 ENTEROS: ")
 
+
 boton_suma = tk.Button(ventana, text = "SUMA", command = sumar)
 boton_suma.pack(pady = 5)
 boton_restar = tk.Button(ventana, text = "RESTAR", command = restar)
@@ -58,4 +59,6 @@ boton_dividir = tk.Button(ventana, text = "DIVIDIR", command = dividir)
 boton_dividir.pack(pady = 5)
 boton_limpiar = tk.Button(ventana, text = "LIMPIAR", command = limpiar)
 boton_limpiar.pack(pady = 5)
+boton_salir = tk.Button(ventana, text = "Salir", command = ventana.quit)
+boton_salir.pack(pady = 5)
 ventana.mainloop()
