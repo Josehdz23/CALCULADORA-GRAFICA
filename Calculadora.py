@@ -39,9 +39,23 @@ def dividir():
     n1 = int(entrada1.get())
     n2 = int(entrada2.get())
     if n2 == 0:
-        etiqueta.config(text= "")
+        etiqueta.config(text= "No se puede dividir entre 0")
+    else:
+        etiqueta.config(text = f"Resultado: {n1 / n2}")
+
+def limpiar():
+    entrada1.delete(0, tk.END)
+    entrada2.delete(0, tk.END)
+    etiqueta.config(text = "CALCULADORA DE 2 ENTEROS: ")
 
 boton_suma = tk.Button(ventana, text = "SUMA", command = sumar)
 boton_suma.pack(pady = 5)
-
+boton_restar = tk.Button(ventana, text = "RESTAR", command = restar)
+boton_restar.pack(pady = 5)
+boton_multiplicar = tk.Button(ventana, text = "MULTIPLICAR", command = multiplicar)
+boton_multiplicar.pack(pady = 5)
+boton_dividir = tk.Button(ventana, text = "DIVIDIR", command = dividir)
+boton_dividir.pack(pady = 5)
+boton_limpiar = tk.Button(ventana, text = "LIMPIAR", command = limpiar)
+boton_limpiar.pack(pady = 5)
 ventana.mainloop()
